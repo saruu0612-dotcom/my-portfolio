@@ -1,5 +1,5 @@
 import { scroller } from "react-scroll";
-i [theme.breakpoints.down("sm")]: {
+[theme.breakpoints.down("sm")]: {
         width: "48%",
         marginRight: theme.spacing(0),
       },
